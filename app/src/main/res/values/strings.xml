@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">TestApp</string>
+    <string name="posts_title">Публикации</string>
+    <string name="back_to_posts">Назад к публикациям</string>
+    <string name="load_failed">Не удалось загрузить данные</string>
+    <string name="retry">Повторить</string>
+    <string name="no_posts">Публикаций пока нет</string>
+</resources>
